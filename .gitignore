@@ -186,3 +186,6 @@ indices/
 docs/node_modules/
 docs/.vitepress/cache/
 docs/.vitepress/dist/
+
+# vcs-versioning 自动生成物（构建期写入，不入库）
+micos/_version.py
