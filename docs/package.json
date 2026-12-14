@@ -11,7 +11,7 @@
     "vitepress": "^1.5.0"
   },
   "dependencies": {
-    "mermaid": "^12.3.0",
+    "mermaid": "^12.4.1",
     "vitepress-plugin-llms": "^1.15.0",
     "vitepress-mermaid-viewer": "^0.5.2"
   },
