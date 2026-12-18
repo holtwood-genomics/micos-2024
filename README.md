@@ -106,7 +106,7 @@ cp config/samples.tsv.template config/samples.tsv
 
 - 主流程按双端测序设计
 - 单机多线程运行；可以放进 Slurm/PBS 作业，但没有原生调度器集成
-- `steps/` 里的 WDL 只是实验性单步骤参考，不是生产 workflow
+- WDL 任务定义（实验性）：`steps/` 里的文件只是实验性单步骤参考，不是生产 workflow
 - `containers/` 里的容器定义只覆盖部分步骤，不是一键全流程镜像
 - `scripts/` 里的扩展分析脚本不属于稳定 CLI 接口
 
